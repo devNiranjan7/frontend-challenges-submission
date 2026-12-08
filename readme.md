@@ -359,6 +359,7 @@ We extend our heartfelt gratitude to all contributors who have made this project
 
 ---
 - [@Copilot](https://github.com/Copilot)
+- [@devNiranjan7](https://github.com/devNiranjan7)
 
 ## 📄 License
 
